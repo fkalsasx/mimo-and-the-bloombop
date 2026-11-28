@@ -28,9 +28,9 @@ The build is not digitally signed, so Windows may show a warning. Keep your secu
 - **Echoes that work together:** recorded movements operate buttons and switches.
 - **Changing gardens:** puzzles with lifts, mushrooms, gravity, keys, and a greenhouse.
 - **A clear goal:** help Mimo, Sprig, and Lumi bring morning back to their frozen home.
-- **The Thorn Sovereign:** a three-phase fight with five attack patterns, a sword, parrying, and dashing.
-- **Play at your pace:** follow the story, find optional memories, or speedrun unlocked chapters.
-- **Accessibility options:** reduced motion, echo contrast, and separate audio settings.
+- **The Thorn Sovereign (`v1.1.0` upgraded):** a three-phase fight with five attack patterns, `100ms` dash & parry input buffering, controller D-Pad arena support, pixel dash afterimages, boss HP damage trail & phase markers, and a flawless duel milestone.
+- **Play at your pace:** follow the story, try the instant-start tutorial, find optional memories, or speedrun unlocked chapters.
+- **Accessibility & PC polish:** reduced motion, echo contrast, separate audio settings, and desktop-clean UI without mobile touch clutter.
 
 ### In-game scenes
 

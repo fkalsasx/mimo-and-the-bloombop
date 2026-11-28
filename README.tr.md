@@ -28,9 +28,9 @@ Dağıtım dijital olarak imzalı değildir. Windows uyarı gösterebilir; güve
 - **Birlikte çalışan yankılar:** kayıtlı hareketlerin düğmeleri ve şalterleri yeniden çalıştırır.
 - **Değişen bahçeler:** asansör, mantar, yerçekimi, anahtar ve sera bulmacaları.
 - **Bir amaç:** Mimo, Sprig ve Lumi ile donmuş evinize sabahı geri getirmek.
-- **Diken Hükümdarı:** üç fazlı dövüş, beş saldırı deseni, kılıç, savuşturma ve atılma.
-- **Kendi hızını seç:** hikâye yolculuğu, isteğe bağlı hatıralar ve açılan bölümlerde hız koşuları.
-- **Erişilebilirlik:** azaltılmış hareket, yankı kontrastı ve ayrı ses ayarları.
+- **Diken Hükümdarı (`v1.1.0` yenilendi):** üç fazlı dövüş, beş saldırı deseni, `100ms` atılma/savuşturma giriş tamponu, kumanda D-Pad desteği, piksel atılma art-görüntüleri, gecikmeli boss can izi & faz işaretçileri ve hasarsız düello başarımı.
+- **Kendi hızını seç:** hikâye yolculuğu, ilk ekrandan "Hemen dene" alıştırması, isteğe bağlı hatıralar ve açılan bölümlerde hız koşuları.
+- **Erişilebilirlik & PC iyileştirmeleri:** azaltılmış hareket, yankı kontrastı, ayrı ses ayarları ve PC'de sanal mobil tuş karmaşasından arındırılmış arayüz.
 
 ### Oyun içinden
 
